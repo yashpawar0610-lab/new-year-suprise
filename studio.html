@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>New Year Surprise 2026 ➔ 2027 • Master Edition</title>
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Ctext y='50%25' x='50%25' dominant-baseline='central' text-anchor='middle' font-size='48'%3E%E2%9C%A8%3C/text%3E%3C/svg%3E">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@700;900&family=Montserrat:wght@400;600;700;900&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <header>
+    <h1>✨ New Year Surprise 2026 ➔ 2027 ✨</h1>
+    <p class="subtitle">Cinematic Masterpiece • High Definition (1080p) • Dual-Layer Studio Clarity</p>
+  </header>
+
+  <div class="main-container">
+
+    <!-- Video Canvas Stage (16:9 Full HD) -->
+    <div class="stage-wrapper">
+      <canvas id="videoCanvas" width="1920" height="1080"></canvas>
+
+      <!-- Click to Start with Audio Overlay (Bypasses Browser Autoplay Blocker) -->
+      <div id="startOverlay" class="start-overlay">
+        <div class="overlay-card">
+          <div class="play-icon-pulse">▶</div>
+          <h2>Click to Start with Music</h2>
+          <p>🎵 "Remember 2026 / End of Beginning" Soundtrack Ready</p>
+        </div>
+      </div>
+    </div>
+
+    <!-- Video-Audio Source (Un-throttled, guaranteed cross-browser stereo audio) -->
+    <video id="bgMusic" src="input_media/newyear%20suprise.mp4" preload="auto" playsinline style="position: absolute; opacity: 0; pointer-events: none; width: 1px; height: 1px;"></video>
+
+    <!-- Playback Controls Bar -->
+    <div class="controls-bar">
+      <div class="button-group">
+        <button id="playBtn" class="primary">▶ Play</button>
+        <button id="restartBtn">🔄 Replay</button>
+        <button id="recordBtn" class="record-btn">🎬 Export HD Video</button>
+      </div>
+
+      <!-- Volume Controls -->
+      <div class="volume-container">
+        <span>🔊</span>
+        <input type="range" id="volumeSlider" min="0" max="1" step="0.05" value="1" title="Volume">
+      </div>
+
+      <!-- Timeline Scrubber -->
+      <div class="timeline-container">
+        <input type="range" id="timeline" min="0" max="100" value="0" step="0.1">
+        <span id="timeDisplay">00:00 / 00:35</span>
+      </div>
+    </div>
+
+    <!-- Management Dashboard Grid -->
+    <div class="dashboard-grid">
+      
+      <!-- Media Panel -->
+      <div class="panel">
+        <h2>
+          <span>📸 Active Media in Montage</span>
+          <span id="mediaCountBadge" class="badge">63 items</span>
+        </h2>
+        
+        <div id="mediaList" class="media-preview-list">
+          <!-- Dynamically populated with m1-m49 & mvid1-mvid14 -->
+        </div>
+
+        <!-- Drag & Drop Zone to add more photos anytime -->
+        <div id="dropzone" class="dropzone">
+          <p>➕ <strong>Click or Drag & Drop</strong> to add more photos or video clips anytime!</p>
+          <input type="file" id="fileInput" multiple accept="image/*,video/*" class="hidden">
+        </div>
+      </div>
+
+      <!-- Settings Panel -->
+      <div class="panel">
+        <h2>⚙️ Customize Video Details</h2>
+
+        <div class="form-group">
+          <label for="protagonistInput">Protagonist Name (Movie Credits)</label>
+          <input type="text" id="protagonistInput" placeholder="e.g., Yash Pawar or You — brave and resilient">
+        </div>
+
+        <div class="form-group">
+          <label for="speedSelect">Photo & Clip Rhythm</label>
+          <select id="speedSelect" style="width: 100%; background: #0d1117; border: 1px solid var(--border-color); color: #f0f6fc; padding: 8px 10px; border-radius: 6px;">
+            <option value="auto" selected>🎯 Auto-Sync (~0.38s / item - perfect for all 63 items)</option>
+            <option value="0.5">⚡ Fast Beat (~0.5s / flash)</option>
+            <option value="0.75">🎵 Balanced Pace (~0.75s / item)</option>
+            <option value="1.5">✨ Cinematic Relaxed (~1.5s / item)</option>
+          </select>
+        </div>
+
+        <div style="background: rgba(245, 197, 24, 0.08); border-left: 3px solid var(--accent-gold); padding: 10px 12px; border-radius: 4px; font-size: 0.82rem; color: #d0d7de; line-height: 1.4; margin-top: 15px;">
+          💡 <strong>Want to add more photos with my help?</strong><br>
+          Just drop any extra photos/videos into the <code>input_media</code> folder and tell me in chat! I will automatically update your montage.
+        </div>
+      </div>
+
+    </div>
+
+  </div>
+
+  <script src="media_list.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>

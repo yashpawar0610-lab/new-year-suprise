@@ -1,0 +1,387 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Happy New Year, My Princess ✨ | 2026 ➔ 2027</title>
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Ctext y='50%25' x='50%25' dominant-baseline='central' text-anchor='middle' font-size='48'%3E%F0%9F%91%91%3C/text%3E%3C/svg%3E">
+
+  <!-- Luxury Royal Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@600;700;800;900&family=Great+Vibes&family=Montserrat:wght@400;500;600;700;800&family=Playfair+Display:ital,wght@0,600;0,700;1,600&display=swap" rel="stylesheet">
+
+  <!-- Fairytale Kingdom Stylesheet -->
+  <link rel="stylesheet" href="princess.css">
+</head>
+<body class="gate-locked">
+
+  <!-- Full-Screen Animated Palace Sky Background -->
+  <canvas id="palaceBgCanvas"></canvas>
+
+  <!-- Magic Fairy Dust Cursor & Celebration Canvas -->
+  <canvas id="sparkleCanvas"></canvas>
+
+  <!-- ======================================================================
+       GRAND PALACE GATE ENTRANCE (3D OPENING REVEAL)
+       ====================================================================== -->
+  <div id="palaceGate" class="palace-gate-overlay">
+    <div class="gate-door gate-door-left"></div>
+    <div class="gate-door gate-door-right"></div>
+
+    <div class="gate-center-content">
+      <div class="gate-crest">🏰👑</div>
+      <div class="crown-badge">
+        <span>✨</span>
+        <span>Royal Kingdom • 2026 ➔ 2027</span>
+      </div>
+
+      <h1 class="hero-title">
+        Happy New Year,
+        <span class="hero-cursive">My Princess ✨</span>
+      </h1>
+
+      <p class="hero-subtitle">
+        A magical fairytale palace built just for you, <strong>My Lil Baby Girl</strong> — filled with stars, our lifetime story, your cinema, and one promise meant to last until our final breath.
+      </p>
+
+      <button class="royal-gate-btn" onclick="enterPalace()">
+        <span>Enter Your Palace</span>
+        <span>✨</span>
+      </button>
+    </div>
+  </div>
+
+  <!-- ======================================================================
+       INSIDE THE PALACE KINGDOM
+       ====================================================================== -->
+  <div class="site-wrapper">
+
+    <!-- Royal Welcome Banner -->
+    <header class="palace-banner">
+      <div class="palace-arch-card">
+        <div class="crown-badge">
+          <span>👑</span>
+          <span>Welcome Home, Her Majesty</span>
+        </div>
+
+        <h2 class="hero-title" style="font-size: clamp(2rem, 5vw, 3.6rem);">
+          2027 Belongs To Us,
+          <span class="hero-cursive">My Lil Baby Girl 💖</span>
+        </h2>
+
+        <div class="castle-divider">🏰 ✨ 🌸 ✨ 🏰</div>
+
+        <p class="hero-subtitle" style="margin-bottom: 10px;">
+          Look at the sky behind you — every twinkling star, every drifting rose petal, and every golden spark in this palace exists just to make you smile today.
+        </p>
+
+        <a href="#constellationSection" class="scroll-down-pill">
+          <span>Explore Your Kingdom</span>
+          <span>↓</span>
+        </a>
+      </div>
+    </header>
+
+    <!-- ======================================================================
+         1. WRITTEN IN THE STARS (INTERACTIVE CONSTELLATION MAP)
+         ====================================================================== -->
+    <section id="constellationSection">
+      <div class="section-header">
+        <span class="section-tag">Royal Wonder #1</span>
+        <h2 class="section-title">Written in the <span>Stars</span></h2>
+        <p class="section-sub">Tap any glowing star in our night sky to connect our constellation and read what my heart sees in you.</p>
+      </div>
+
+      <div class="constellation-panel">
+        <div class="constellation-stage">
+          <canvas id="constellationCanvas"></canvas>
+        </div>
+
+        <div class="star-message-card">
+          <div id="starMessageTitle" class="star-message-title">👑 Star #1 — My Lil Baby Girl</div>
+          <p id="starMessageBody" class="star-message-body">
+            "No matter how old we get or how big the world becomes, you will always be my precious Lil Baby Girl to love, protect, and adore."
+          </p>
+        </div>
+
+        <div class="constellation-controls">
+          <span style="font-size: 0.85rem; color: var(--text-soft);">✨ Click each star on the map above to light up our full heart</span>
+          <button class="primary" onclick="illuminateAllStars()">🌟 Illuminate All Stars</button>
+        </div>
+      </div>
+    </section>
+
+    <!-- ======================================================================
+         2. OUR LIFETIME STORYBOOK (INTERACTIVE CHAPTERS OF FOREVER)
+         ====================================================================== -->
+    <section id="storybookSection">
+      <div class="section-header">
+        <span class="section-tag">Royal Wonder #2</span>
+        <h2 class="section-title">Our Lifetime <span>Storybook</span></h2>
+        <p class="section-sub">Not just wishes for one year — every chapter I want to live with you, from today until our very last breath.</p>
+      </div>
+
+      <div class="storybook-wrapper">
+        <div class="chapter-tabs">
+          <button class="chapter-tab active" onclick="showChapter(0)">I. Happy &amp; Sad Days</button>
+          <button class="chapter-tab" onclick="showChapter(1)">II. Telling Our Parents</button>
+          <button class="chapter-tab" onclick="showChapter(2)">III. Getting Married</button>
+          <button class="chapter-tab" onclick="showChapter(3)">IV. Our Dada's Girl</button>
+          <button class="chapter-tab" onclick="showChapter(4)">V. Old Age Together</button>
+        </div>
+
+        <div id="storybookPage" class="storybook-page">
+          <div class="chapter-visual">
+            <div id="chapterEmoji" class="chapter-emoji">🌦️💖</div>
+            <span id="chapterBadge" class="chapter-badge">Chapter I • Always Together</span>
+          </div>
+
+          <div class="chapter-content">
+            <h3 id="chapterTitle">Every Happy Day &amp; Every Sad Day</h3>
+            <p id="chapterText">
+              I don't just want to be there when everything is easy and bright. I want to enjoy every single moment of life with you—celebrating your happiest days with you, and holding you tighter on your sad days so you never feel alone for even a second.
+            </p>
+          </div>
+        </div>
+
+        <div class="chapter-nav">
+          <button onclick="showChapter(currentChapter - 1)">← Previous Chapter</button>
+          <span id="chapterCounter" style="color: var(--gold); font-weight: 700; font-size: 0.9rem;">Chapter 1 of 5</span>
+          <button class="primary" onclick="showChapter(currentChapter + 1)">Next Chapter →</button>
+        </div>
+      </div>
+    </section>
+
+    <!-- ======================================================================
+         3. PRINCESS PAMPER LOUNGE (HUG METER + ROYAL PASSES)
+         ====================================================================== -->
+    <section id="pamperSection">
+      <div class="section-header">
+        <span class="section-tag">Royal Wonder #3</span>
+        <h2 class="section-title">The <span>Princess</span> Pamper Lounge</h2>
+        <p class="section-sub">Because My Lil Baby Girl deserves endless spoiling, hugs, and royal treatment every single day of 2027.</p>
+      </div>
+
+      <div class="pamper-grid">
+        <!-- Interactive Hug & Kiss Meter -->
+        <div class="hug-meter-card">
+          <span class="badge" style="margin-bottom: 10px;">Instant Cuddle Generator</span>
+          <h3 style="font-family: 'Cinzel', serif; color: var(--gold); font-size: 1.3rem;">Send Yourself a Hug</h3>
+
+          <button class="heart-pulse-btn" onclick="sendPrincessHug(event)" title="Tap for a hug & kiss!">💖</button>
+
+          <div id="hugCountText" style="font-weight: 700; color: var(--rose); font-size: 1rem;">0 Hugs &amp; Kisses Sent 💖</div>
+
+          <div class="love-bar-bg">
+            <div id="loveBarFill" class="love-bar-fill"></div>
+          </div>
+
+          <p id="hugStatusText" style="font-size: 0.88rem; color: var(--text-soft); line-height: 1.5; margin-top: 6px;">
+            Tap the heart to send Princess endless hugs &amp; kisses! 💕
+          </p>
+        </div>
+
+        <!-- Claimable Royal Passes -->
+        <div class="passes-grid">
+          <div class="royal-pass" onclick="claimPass(this, event)">
+            <div>
+              <div class="pass-icon">👑</div>
+              <h4 class="pass-title">Forever Princess Treatment</h4>
+              <p class="pass-desc">Redeemable anytime for extra spoiling, soft compliments, and total royal attention.</p>
+            </div>
+            <span class="pass-stamp">Tap to Claim ✨</span>
+          </div>
+
+          <div class="royal-pass" onclick="claimPass(this, event)">
+            <div>
+              <div class="pass-icon">🫂</div>
+              <h4 class="pass-title">Bad-Day Rescue Hug</h4>
+              <p class="pass-desc">Valid on any sad or tiring day — instant tight hug &amp; someone to listen for hours.</p>
+            </div>
+            <span class="pass-stamp">Tap to Claim ✨</span>
+          </div>
+
+          <div class="royal-pass" onclick="claimPass(this, event)">
+            <div>
+              <div class="pass-icon">💋</div>
+              <h4 class="pass-title">Unlimited Forehead Kisses</h4>
+              <p class="pass-desc">Never expires. Redeemable morning, afternoon, and right before you fall asleep.</p>
+            </div>
+            <span class="pass-stamp">Tap to Claim ✨</span>
+          </div>
+
+          <div class="royal-pass" onclick="claimPass(this, event)">
+            <div>
+              <div class="pass-icon">🍫</div>
+              <h4 class="pass-title">Midnight Cravings Pass</h4>
+              <p class="pass-desc">Whatever sweet treat or comfort food My Lil Baby Girl wants — delivered with love.</p>
+            </div>
+            <span class="pass-stamp">Tap to Claim ✨</span>
+          </div>
+
+          <div class="royal-pass" onclick="claimPass(this, event)">
+            <div>
+              <div class="pass-icon">🎀</div>
+              <h4 class="pass-title">Future "Dada's Girl" Pact</h4>
+              <p class="pass-desc">Reserved spot in our future happy home for our cute little Dada's-obsessed princess.</p>
+            </div>
+            <span class="pass-stamp">Tap to Claim ✨</span>
+          </div>
+
+          <div class="royal-pass" onclick="claimPass(this, event)">
+            <div>
+              <div class="pass-icon">💍</div>
+              <h4 class="pass-title">Hand-in-Hand Lifetime Pass</h4>
+              <p class="pass-desc">Valid through telling our parents, our wedding day, and all the way into old age.</p>
+            </div>
+            <span class="pass-stamp">Tap to Claim ✨</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ======================================================================
+         4. THE ROYAL CINEMA (MASTER VIDEO FINALE + MEMORY VAULT)
+         ====================================================================== -->
+    <section id="royalCinema">
+      <div class="section-header">
+        <span class="section-tag">Our Memories On Screen</span>
+        <h2 class="section-title">The Royal <span>Cinema</span></h2>
+        <p style="color: var(--rose); font-family: 'Great Vibes', cursive; font-size: 2.1rem; margin-top: 6px;">
+          "Every picture, every clip, every heartbeat of ours..."
+        </p>
+      </div>
+
+      <div class="cinema-frame-wrapper">
+        <div class="cinema-title-bar">
+          <h3>🎬 MOMENTS OF 2026 • WELCOME 2027</h3>
+          <span class="badge" id="mediaCountBadge">63 items</span>
+        </div>
+
+        <div class="stage-wrapper">
+          <canvas id="videoCanvas" width="1920" height="1080"></canvas>
+
+          <div id="startOverlay" class="start-overlay">
+            <div class="overlay-card">
+              <div class="play-icon-pulse">▶</div>
+              <h2 style="font-family: 'Cinzel', serif; font-size: 1.6rem; color: #ffd700; margin-bottom: 8px;">Play Private Screening</h2>
+              <p style="color: #d2cbe6; font-size: 0.95rem;">🎵 Sound &amp; Our 63-Memory Film Ready</p>
+            </div>
+          </div>
+        </div>
+
+        <video id="bgMusic" src="input_media/newyear%20suprise.mp4" preload="auto" playsinline style="position: absolute; opacity: 0; pointer-events: none; width: 1px; height: 1px;"></video>
+
+        <div class="controls-bar">
+          <div class="button-group">
+            <button id="playBtn" class="primary">▶ Play</button>
+            <button id="restartBtn">🔄 Replay</button>
+            <button id="recordBtn" class="record-btn">🎬 Export HD Video</button>
+          </div>
+
+          <div class="volume-container">
+            <span>🔊</span>
+            <input type="range" id="volumeSlider" min="0" max="1" step="0.05" value="1" title="Volume">
+          </div>
+
+          <div class="timeline-container">
+            <input type="range" id="timeline" min="0" max="100" value="0" step="0.1">
+            <span id="timeDisplay">00:00 / 00:35</span>
+          </div>
+        </div>
+
+        <!-- Independent Memory Vault & Add Button -->
+        <div class="album-vault">
+          <div class="vault-header">
+            <h4>📸 Royal Memory Vault</h4>
+            <span style="font-size: 0.85rem; color: var(--text-soft);">All loaded treasures</span>
+          </div>
+
+          <div id="mediaList" class="media-preview-list"></div>
+
+          <div id="dropzone" class="dropzone">
+            <p>➕ <strong>Click or Drag &amp; Drop</strong> to add more photos or videos into your vault!</p>
+            <input type="file" id="fileInput" multiple accept="image/*,video/*" class="hidden">
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ======================================================================
+         5. AT LAST: THE ETERNAL PROMISE (WAX-SEALED FINAL VOW)
+         ====================================================================== -->
+    <section class="promise-section" id="eternalPromiseSection">
+      <div class="section-header">
+        <span class="section-tag">The Final Vow • Open Last</span>
+        <h2 class="section-title">My Promise <span>Until My Last Breath</span></h2>
+      </div>
+
+      <div class="promise-seal-stage">
+        <!-- Sealed State -->
+        <div id="promiseSealedView">
+          <p style="font-family: 'Playfair Display', serif; font-size: 1.25rem; color: #fff; max-width: 580px; margin: 0 auto 14px; line-height: 1.7;">
+            Before 2027 begins, I sealed one final promise from the deepest corner of my heart for you, <strong>My Lil Baby Girl</strong>...
+          </p>
+
+          <button class="wax-seal-btn" onclick="openEternalPromise(event)">
+            <span class="wax-seal-icon">💍</span>
+            <span class="wax-seal-label">Tap to Break<br>Royal Seal</span>
+          </button>
+
+          <p style="font-size: 0.85rem; color: var(--rose); letter-spacing: 2px; text-transform: uppercase;">
+            ✨ Sealed With Endless Love ✨
+          </p>
+        </div>
+
+        <!-- Unfurled Final Promise Letter -->
+        <div id="promiseOpenView" class="promise-scroll-letter hidden">
+          <h3>To My Forever Princess,</h3>
+
+          <p class="promise-paragraph">
+            Just like we are standing together right now, this is my promise to you — <span class="promise-highlight">we will be together until the very last breath of my life.</span>
+          </p>
+
+          <p class="promise-paragraph">
+            I want to live and enjoy every single moment of life with you. Not just your bright, smiling, happy days — I want to stand right beside you on your <span class="promise-highlight">sad days</span> too, holding you close so you never have to carry any pain alone.
+          </p>
+
+          <p class="promise-paragraph">
+            I want the day where we <span class="promise-highlight">tell our parents together</span>, standing hand in hand with pride. I want the day we <span class="promise-highlight">get married</span> and build a happy, peaceful life under one roof. And I dream of the day we welcome our own <span class="promise-highlight">cute little baby girl together — a sweet little girl who is completely obsessed with her Dada</span>, while you forever stay my first, most precious Lil Baby Girl.
+          </p>
+
+          <p class="promise-paragraph">
+            And years from now, in our <span class="promise-highlight">old age</span>, when our hair turns silver and our hands are wrinkled — when I am lying on my death bed and you are sitting right beside me, <span class="promise-highlight">holding my wrinkled hand in yours</span> — even at my very last breath, I will look into your eyes and promise you once again that in this life and every life after, <span class="promise-highlight">I will always choose YOU as my one and only life partner.</span>
+          </p>
+
+          <div class="promise-signature">
+            <p class="promise-sign-script">I loveeeee you sooo sooo much, My Lil Baby Girl 💖</p>
+            <p style="font-family: 'Cinzel', serif; color: var(--gold); letter-spacing: 3px; font-size: 1rem; font-weight: 700;">
+              HAPPY NEW YEAR 2027, MY PRINCESS 👑
+            </p>
+
+            <button id="acceptPromiseBtn" class="accept-vow-btn" onclick="acceptEternalPromise(event)">
+              💍 Seal Our Promise Forever 💖
+            </button>
+
+            <p id="promiseAcceptedMsg" class="hidden" style="margin-top: 16px; color: var(--rose); font-family: 'Playfair Display', serif; font-style: italic; font-size: 1.15rem;">
+              ✨ Promise locked in the stars forever — 2027 &amp; every breath after! ✨
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="royal-footer">
+      <p class="footer-quote">Always yours, until my very last breath.</p>
+      <p class="footer-sub">HAPPY NEW YEAR 2027 • FOR MY PRINCESS &amp; MY LIL BABY GIRL 👑💖</p>
+    </footer>
+
+  </div>
+
+  <!-- Scripts -->
+  <script src="media_list.js"></script>
+  <script src="princess.js"></script>
+</body>
+</html>
